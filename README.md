@@ -1,13 +1,10 @@
 # Retail Pulse Bangladesh
 
-**POS + ERP software for Bangladeshi retail businesses**  
-**বাংলাদেশের খুচরা ব্যবসার জন্য POS + ERP সফটওয়্যার**
+**POS + ERP software for Bangladeshi businesses** — shop, grocery, pharmacy, clothing and other retail businesses in one place.
 
-## English
+**বাংলাদেশের ব্যবসার জন্য POS + ERP সফটওয়্যার** — দোকান, মুদি, ফার্মেসি, কাপড় ও অন্যান্য খুচরা ব্যবসা এক জায়গায়।
 
-Retail Pulse Bangladesh is a point-of-sale (POS) and enterprise resource planning (ERP) software package designed for retail businesses in Bangladesh. Version **v1.4** is published in this repository with the ready-to-use software package and the source code archive.
-
-## Screenshots
+## Screenshots (ইন্টারফেস প্রিভিউ)
 
 ### Sign In
 
@@ -25,89 +22,46 @@ Retail Pulse Bangladesh is a point-of-sale (POS) and enterprise resource plannin
 
 ![Inventory](screenshots/4-inventory.png)
 
-### Features
+## First Sign In (প্রথমবার ঢোকার নিয়ম)
 
-- Point of sale (POS) billing and checkout for retail counters
-- Product, inventory and stock management
-- Purchase and supplier management
-- Customer and sales management
-- Accounts, expenses and day-to-day business records
-- Sales, stock and business reports for decision-making
-- Designed for Bangladeshi retail workflows and local business needs
-
-### Download (v1.4)
-
-Go to the **Releases** section of this repository and download:
-
-- `RetailPulse-v1.4-Package.zip` — the Retail Pulse Bangladesh v1.4 software package
-- `RetailPulse-v1.4-Source.zip` — the v1.4 source code archive (also available in this repository)
-
-### Install / Run
-
-1. Download `RetailPulse-v1.4-Package.zip` from the v1.4 release.
-2. Extract (unzip) the package to a folder on your computer.
-3. Follow the setup/run instructions included inside the extracted package to start the software.
-4. Keep a backup of your business data before upgrading from an earlier version.
-
-### First Sign In
-
-After installing, sign in for the first time with the default administrator account:
+After installation, sign in with the default account:
 
 - **Username:** `Admin`
 - **Password:** `admin123`
 
-> **Important:** Change the default password immediately after your first sign in.
+ইনস্টলের পর এই ডিফল্ট অ্যাকাউন্ট দিয়ে ঢুকুন। **প্রথমবার ঢোকার পর অবশ্যই পাসওয়ার্ড বদলে ফেলুন।**
 
-### Source code
+## Download (ডাউনলোড)
 
-Download `RetailPulse-v1.4-Source.zip` from the release (or from this repository), extract it, and follow the project files inside the archive to build or run from source.
+Latest version: **v1.4** — see the [Releases](https://github.com/minhajulislamtanvir/retailpulsebangladesh/releases) page.
 
----
+- `RetailPulse-v1.4-Package.zip` — ready-to-use software package (ব্যবহারের জন্য প্রস্তুত প্যাকেজ)
+- `RetailPulse-v1.4-Source.zip` — source code (সোর্স কোড)
 
-## বাংলা
+## Install on Windows (Windows-এ ইনস্টল)
 
-Retail Pulse Bangladesh হলো বাংলাদেশের খুচরা (রিটেইল) ব্যবসার জন্য তৈরি একটি পয়েন্ট অব সেল (POS) ও এন্টারপ্রাইজ রিসোর্স প্ল্যানিং (ERP) সফটওয়্যার প্যাকেজ। এই রিপোজিটরিতে **v1.4** সংস্করণের ব্যবহারযোগ্য সফটওয়্যার প্যাকেজ এবং সোর্স কোড আর্কাইভ প্রকাশ করা হয়েছে।
+1. Download `RetailPulse-v1.4-Package.zip` from the latest release.
+2. Unzip it to a folder (for example `C:\RetailPulse`).
+3. Run the software from that folder and sign in with the default account above.
+4. Change the default password, then add your shop details, products and opening stock.
 
-### ফিচারসমূহ
+বাংলা: রিলিজ পেজ থেকে প্যাকেজটি ডাউনলোড করে আনজিপ করুন, তারপর সফটওয়্যার চালু করে উপরের ডিফল্ট অ্যাকাউন্ট দিয়ে ঢুকুন। ঢোকার পর পাসওয়ার্ড বদলে দোকানের তথ্য, পণ্য ও প্রাথমিক স্টক যোগ করুন।
 
-- খুচরা বিক্রির কাউন্টারের জন্য POS বিলিং ও চেকআউট
-- পণ্য, ইনভেন্টরি ও স্টক ব্যবস্থাপনা
-- ক্রয় ও সরবরাহকারী (সাপ্লায়ার) ব্যবস্থাপনা
-- গ্রাহক ও বিক্রয় ব্যবস্থাপনা
-- হিসাব, খরচ ও দৈনন্দিন ব্যবসায়িক রেকর্ড
-- সিদ্ধান্ত নেওয়ার জন্য বিক্রয়, স্টক ও ব্যবসায়িক রিপোর্ট
-- বাংলাদেশের খুচরা ব্যবসার কাজের ধারা ও স্থানীয় প্রয়োজন অনুযায়ী তৈরি
+## Features (ফিচার)
 
-### ডাউনলোড (v1.4)
+- **POS billing** — fast sales counter with product search (দ্রুত বিক্রি ও বিল)
+- **Inventory & stock** — product list, stock in/out and low-stock tracking (পণ্য ও স্টক ব্যবস্থাপনা)
+- **Purchase & supplier** — buying records and supplier dues (ক্রয় ও সরবরাহকারী)
+- **Customer & sales history** — customer records and past sales (গ্রাহক ও বিক্রির হিসাব)
+- **Accounts & expenses** — daily income, expense and cash records (হিসাব ও খরচ)
+- **Reports** — sales, stock and profit reports for decisions (রিপোর্ট)
+- **Admin dashboard** — business overview at a glance (এক নজরে ব্যবসার অবস্থা)
 
-এই রিপোজিটরির **Releases** অংশে গিয়ে ডাউনলোড করুন:
+## Source code (সোর্স কোড)
 
-- `RetailPulse-v1.4-Package.zip` — Retail Pulse Bangladesh v1.4 সফটওয়্যার প্যাকেজ
-- `RetailPulse-v1.4-Source.zip` — v1.4 সোর্স কোড আর্কাইভ (এই রিপোজিটরিতেও পাওয়া যাবে)
+`RetailPulse-v1.4-Source.zip` contains the v1.4 source. It is also attached to the v1.4 release.
 
-### ইনস্টল / চালানো
+## Notes (নোট)
 
-1. v1.4 রিলিজ থেকে `RetailPulse-v1.4-Package.zip` ডাউনলোড করুন।
-2. প্যাকেজটি আপনার কম্পিউটারের একটি ফোল্ডারে এক্সট্র্যাক্ট (আনজিপ) করুন।
-3. এক্সট্র্যাক্ট করা প্যাকেজের ভেতরে দেওয়া সেটআপ/চালানোর নির্দেশনা অনুসরণ করে সফটওয়্যারটি চালু করুন।
-4. আগের সংস্করণ থেকে আপগ্রেড করার আগে আপনার ব্যবসায়িক ডেটার ব্যাকআপ রাখুন।
-
-### প্রথমবার সাইন ইন
-
-ইনস্টল করার পর প্রথমবার ডিফল্ট অ্যাডমিনিস্ট্রেটর অ্যাকাউন্ট দিয়ে সাইন ইন করুন:
-
-- **ইউজারনেম:** `Admin`
-- **পাসওয়ার্ড:** `admin123`
-
-> **গুরুত্বপূর্ণ:** প্রথমবার সাইন ইন করার পরপরই ডিফল্ট পাসওয়ার্ডটি পরিবর্তন করুন।
-
-### সোর্স কোড
-
-রিলিজ থেকে (অথবা এই রিপোজিটরি থেকে) `RetailPulse-v1.4-Source.zip` ডাউনলোড করে এক্সট্র্যাক্ট করুন এবং আর্কাইভের ভেতরের প্রজেক্ট ফাইল অনুসরণ করে সোর্স থেকে বিল্ড বা চালান।
-
----
-
-## Version
-
-- Current release: **v1.4**
-- Repository: https://github.com/minhajulislamtanvir/retailpulsebangladesh
+- Keep a backup of your business data before upgrading.
+- আপগ্রেডের আগে ব্যবসার ডেটার ব্যাকআপ রাখুন।
