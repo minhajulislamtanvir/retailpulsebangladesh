@@ -7,6 +7,24 @@
 
 Retail Pulse Bangladesh is a point-of-sale (POS) and enterprise resource planning (ERP) software package designed for retail businesses in Bangladesh. Version **v1.4** is published in this repository with the ready-to-use software package and the source code archive.
 
+## Screenshots
+
+### Sign In
+
+![Sign In](screenshots/1-sign-in.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/2-admin-dashboard.png)
+
+### Sales Panel
+
+![Sales Panel](screenshots/3-sales-panel.png)
+
+### Inventory
+
+![Inventory](screenshots/4-inventory.png)
+
 ### Features
 
 - Point of sale (POS) billing and checkout for retail counters
@@ -30,6 +48,15 @@ Go to the **Releases** section of this repository and download:
 2. Extract (unzip) the package to a folder on your computer.
 3. Follow the setup/run instructions included inside the extracted package to start the software.
 4. Keep a backup of your business data before upgrading from an earlier version.
+
+### First Sign In
+
+After installing, sign in for the first time with the default administrator account:
+
+- **Username:** `Admin`
+- **Password:** `admin123`
+
+> **Important:** Change the default password immediately after your first sign in.
 
 ### Source code
 
@@ -64,6 +91,15 @@ Retail Pulse Bangladesh হলো বাংলাদেশের খুচরা
 2. প্যাকেজটি আপনার কম্পিউটারের একটি ফোল্ডারে এক্সট্র্যাক্ট (আনজিপ) করুন।
 3. এক্সট্র্যাক্ট করা প্যাকেজের ভেতরে দেওয়া সেটআপ/চালানোর নির্দেশনা অনুসরণ করে সফটওয়্যারটি চালু করুন।
 4. আগের সংস্করণ থেকে আপগ্রেড করার আগে আপনার ব্যবসায়িক ডেটার ব্যাকআপ রাখুন।
+
+### প্রথমবার সাইন ইন
+
+ইনস্টল করার পর প্রথমবার ডিফল্ট অ্যাডমিনিস্ট্রেটর অ্যাকাউন্ট দিয়ে সাইন ইন করুন:
+
+- **ইউজারনেম:** `Admin`
+- **পাসওয়ার্ড:** `admin123`
+
+> **গুরুত্বপূর্ণ:** প্রথমবার সাইন ইন করার পরপরই ডিফল্ট পাসওয়ার্ডটি পরিবর্তন করুন।
 
 ### সোর্স কোড
 
