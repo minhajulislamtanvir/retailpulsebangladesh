@@ -1,8 +1,8 @@
 # Retail Pulse Bangladesh
 
-**POS + ERP software for Bangladeshi businesses** — shop, grocery, pharmacy, clothing and other retail businesses in one place.
+**POS + ERP software for Bangladeshi businesses** — shop, grocery, pharmacy, restaurant, or any service business. One software, one sign-in: the Administrator enters and creates other users.
 
-**বাংলাদেশের ব্যবসার জন্য POS + ERP সফটওয়্যার** — দোকান, মুদি, ফার্মেসি, কাপড় ও অন্যান্য খুচরা ব্যবসা এক জায়গায়।
+**বাংলাদেশের ব্যবসার জন্য POS + ERP সফটওয়্যার** — দোকান, মুদি, ফার্মেসি, রেস্টুরেন্ট বা যেকোনো সেবামূলক ব্যবসার জন্য। একটি সফটওয়্যার, একটি সাইন-ইন: অ্যাডমিনিস্ট্রেটর ঢুকে অন্য ব্যবহারকারীদের তৈরি করেন।
 
 ## Screenshots (ইন্টারফেস প্রিভিউ)
 
