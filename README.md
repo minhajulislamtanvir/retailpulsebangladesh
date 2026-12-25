@@ -40,12 +40,12 @@ Admin Staff-এ যাকে add করে password দেবে, শুধু �
 
 Go to **Releases** and download:
 
-- `RetailPulse-v1.4-Package.zip` — Windows software package (Setup + app)
-- `RetailPulse-v1.4-Source.zip` — full source code
+- `RetailPulse-v2.1-Package.zip` — Windows software package (Setup + app)
+- `RetailPulse-v2.1-Source.zip` — full source code
 
 ## Install on Windows (ইনস্টল)
 
-1. Download and unzip `RetailPulse-v1.4-Package.zip`.
+1. Download and unzip `RetailPulse-v2.1-Package.zip`.
 2. Run `RetailPulse-Setup.exe`, choose install location.
 3. If Windows SmartScreen shows a warning, click **More info → Run anyway** (installer is unsigned).
 4. Open **Retail Pulse Bangladesh** from the Desktop shortcut.
